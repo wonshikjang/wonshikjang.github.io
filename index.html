@@ -206,6 +206,35 @@
   }
   .pub-links a:hover { color: var(--accent); }
 
+  .pub { scroll-margin-top: 24px; }
+  .pub-info { min-width: 0; }
+  .pub-links { flex-wrap: wrap; }
+
+  /* Figure-style thumbnails: show the whole figure on white instead of cropping */
+  .pub-thumb--figure {
+    background: #fff;
+    border: 1px solid var(--border);
+  }
+  .pub-thumb--figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  .pub-badge--review {
+    background: #f1f1ed;
+    color: #666;
+  }
+
+  .pub-award {
+    font-size: 13px;
+    font-weight: 600;
+    color: #9a5000;
+    margin-bottom: 4px;
+  }
+  .pub-award a { color: inherit; }
+
   /* ── Education / Experience ── */
   .timeline-item {
     padding: 10px 0;
@@ -295,6 +324,10 @@
     <h2 class="section-title">News</h2>
     <ul class="news-list">
       <li>
+        <span class="news-date">Dec 2026</span>
+        <span>🏆 <a href="#memvpr">MemVPR</a> received the <strong>Best Intelligence Paper Award</strong> at <strong>RiTA 2026</strong>!</span>
+      </li>
+      <li>
         <span class="news-date">Mar 2026</span>
         <span>🎉 One paper accepted to <strong>CVPR 2026</strong>!</span>
       </li>
@@ -309,7 +342,42 @@
   <section>
     <h2 class="section-title">Publications</h2>
 
-    <div class="pub">
+    <div class="pub" id="recallnav">
+      <a class="pub-thumb pub-thumb--figure" href="images/recallnav_teaser.png" target="_blank" rel="noopener">
+        <img src="images/recallnav_teaser.png" alt="RecallNav teaser: reusing visual memory across successive navigation goals" loading="lazy">
+      </a>
+      <div class="pub-info">
+        <div class="pub-title">Learning When to Recall and Where to Search for Lifelong Multi-Modal Navigation</div>
+        <div class="pub-authors"><span class="me">Won Shik Jang</span>, Ue-Hwan Kim</div>
+        <div class="pub-venue">
+          <span class="pub-badge pub-badge--review">Under review</span>
+          Manuscript, 2026
+        </div>
+      </div>
+    </div>
+
+    <div class="pub" id="memvpr">
+      <a class="pub-thumb pub-thumb--figure" href="images/memvpr_teaser.png" target="_blank" rel="noopener">
+        <img src="images/memvpr_teaser.png" alt="MemVPR pipeline: token memory and MemFormer fusion for visual place recognition" loading="lazy">
+      </a>
+      <div class="pub-info">
+        <div class="pub-title">MemVPR: A Plug-In Token Memory for Sequence-Aware Visual Place Recognition</div>
+        <div class="pub-authors">Seonmo Kim, <span class="me">Won Shik Jang</span>, Jaewoo Kim, Suji Jang, Ue-Hwan Kim</div>
+        <div class="pub-venue">
+          <span class="pub-badge">RiTA 2026</span>
+          International Conference on Robot Intelligence Technology and Applications
+        </div>
+        <div class="pub-award">🏆 <a href="images/memvpr_award.png" target="_blank" rel="noopener">Best Intelligence Paper Award</a></div>
+        <div class="pub-links">
+          <a href="https://github.com/AutoCompSysLab/MemVPR" target="_blank">[Code]</a>
+          <!-- PDF link disabled for now; restore together with papers/MemVPR.pdf
+          <a href="papers/MemVPR.pdf" target="_blank">[PDF]</a>
+          -->
+        </div>
+      </div>
+    </div>
+
+    <div class="pub" id="contextnav">
       <div class="pub-thumb">
         <img src="images/contextNav_teaser.png" alt="Context-Nav" style="width:100%;height:100%;object-fit:cover;border-radius:6px;">
       </div>
@@ -377,6 +445,14 @@
     <h2 class="section-title">Awards</h2>
 
     <div class="timeline-item">
+      <div class="timeline-year">Dec 2026</div>
+      <div class="timeline-body">
+        <h3>Best Intelligence Paper Award</h3>
+        <p>RiTA 2026 · <a href="#memvpr">MemVPR</a> · <a href="images/memvpr_award.png" target="_blank" rel="noopener">[Certificate]</a></p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
       <div class="timeline-year">2017 – 2022</div>
       <div class="timeline-body">
         <h3>National Excellence Scholarship (Science & Engineering)</h3>
@@ -386,4 +462,10 @@
   </section>
 
   <footer>
-    © 2026 Won Shik Jang · Last updated A
+    © 2026 Won Shik Jang · Last updated Dec 2026
+  </footer>
+
+</div>
+
+</body>
+</html>
